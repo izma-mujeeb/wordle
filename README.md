@@ -1,6 +1,6 @@
 Description: 
 
-Using front-end technologies, such as HTML, CSS and JavaScript, I recreated the famous game, Wordle. Users will have to guess a 5 letter word and after every guess, they will know which letters are in the correct place, not in the word, and are in the word and incorrect place. 
+Using common front-end technologies, I recreated the famous game, Wordle. Users have 5 attempts at guessing a 5 letter word. After every guess, green will represent letters are in the correct place, yellow will represent letters in the word but incorrect place, and gray will represent letters not in the word. 
 
 Technologies: 
 
